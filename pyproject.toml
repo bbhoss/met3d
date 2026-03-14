@@ -1,0 +1,6 @@
+[project]
+name = "met3d"
+version = "0.1.0"
+description = "Scraper/downloader for Met Museum 3D models"
+requires-python = ">=3.13"
+dependencies = ["httpx"]

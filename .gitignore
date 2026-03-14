@@ -1,0 +1,6 @@
+models/
+output/
+js_chunks/
+manifest.json
+__pycache__/
+.venv/
