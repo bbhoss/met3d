@@ -394,8 +394,8 @@ def main():
     parser.add_argument("--output-dir", default=".", help="Output directory (default: .)")
     parser.add_argument("--skip-download", action="store_true",
                         help="Only build manifest, skip model downloads")
-    parser.add_argument("--format", choices=["glb", "usdz", "all"], default="glb",
-                        help="Model format(s) to download (default: glb)")
+    parser.add_argument("--format", choices=["glb", "usdz", "all"], default="all",
+                        help="Model format(s) to download (default: all)")
     parser.add_argument("--concurrency", type=int, default=3,
                         help="Parallel requests (default: 3)")
     parser.add_argument("--force", action="store_true",
